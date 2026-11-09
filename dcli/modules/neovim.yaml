@@ -12,3 +12,4 @@ packages:
   - qt6-declarative
   - gopls
   - vscode-html-languageserver
+  - zls-bin
