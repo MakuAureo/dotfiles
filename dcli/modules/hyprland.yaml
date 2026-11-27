@@ -20,3 +20,4 @@ packages:
   - xdg-utils
   - wayfreeze
   - flatpak:app.zen_browser.zen
+  - librewolf

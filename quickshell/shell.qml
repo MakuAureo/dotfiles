@@ -8,6 +8,7 @@ Scope {
         model: Quickshell.screens
 
         StatusBar {
+            required property var modelData
             screen: modelData
         }
     }
